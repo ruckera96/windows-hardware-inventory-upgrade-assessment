@@ -60,7 +60,7 @@ Returns reported memory location, capacity (bytes), and speed.
 
 ## Evidence
 
-![PowerShell hardware inventory showing the computer, processor, disk and memory results](screenshots/hardware-inventory.png)
+![PowerShell hardware inventory showing the computer, processor, disk and memory results](screenshots/hardware-inventory.PNG)
 
 This screenshot records the actual baseline output. It contains no visible serial number, username, account, network address, or credentials. Hardware model names are retained for reproducibility.
 
@@ -71,7 +71,7 @@ This screenshot records the actual baseline output. It contains no visible seria
 - CPU and GPU: not practical upgrades on this laptop; remain the main performance constraints.
 - Expected outcome: more file capacity and less memory pressure, not guaranteed higher gaming frame rates or suitability for heavy music production.
 
-## Next steps (not yet completed)
+## Additional Hardware Diagnostics
 
 ```powershell
 Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion
